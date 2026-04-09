@@ -1,0 +1,13 @@
+# Source and config files (not deployed)
+*.md
+*.py
+*.sh
+*.yaml
+*.yml
+node_modules/
+src/
+alerting_docs/
+.env*
+*.log
+.DS_Store
+Thumbs.db
